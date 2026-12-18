@@ -160,6 +160,7 @@ const greenScenes = [
 
     {
         image: "ending 3.png",
+        folder: "endings",
         speaker: "You",
         text: "Oh no... I barely studied for this exam. What happened to all that good luck?"
     },
@@ -364,11 +365,13 @@ function displayScene() {
 
     } else {
 
-    const folder = scene.ending
-        ? "endings"
-        : currentStory === "intro"
-            ? "intro"
-            : currentStory + " bottle";
+        const folder = scene.folder || (
+            scene.ending
+                ? "endings"
+                : currentStory === "intro"
+                    ? "intro"
+                    : currentStory + " bottle"
+        );
 
         sceneImage.src =
             `images/${selectedCharacter}/${folder}/${selectedCharacter} ${scene.image}`;
