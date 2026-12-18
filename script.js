@@ -159,7 +159,7 @@ const greenScenes = [
     },
 
     {
-        image: "stressed.png",
+        image: "ending 3.png",
         speaker: "You",
         text: "Oh no... I barely studied for this exam. What happened to all that good luck?"
     },
